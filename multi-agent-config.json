@@ -1,0 +1,125 @@
+{
+  "agents": {
+    "defaults": {
+      "workspace": "/Users/fengjiajun/.openclaw/workspace",
+      "model": {
+        "primary": "deepseek/deepseek-reasoner"
+      },
+      "skills": [
+        "healthcheck",
+        "node-connect",
+        "skill-creator",
+        "weather"
+      ]
+    },
+    "list": [
+      {
+        "id": "main",
+        "workspace": "/Users/fengjiajun/.openclaw/workspace",
+        "identity": {
+          "name": "OpenClaw 主调度器",
+          "emoji": "🦞",
+          "theme": "space lobster",
+          "avatar": "avatars/openclaw.png"
+        },
+        "skills": [
+          "healthcheck",
+          "node-connect",
+          "skill-creator",
+          "weather",
+          "coding-agent",
+          "github"
+        ]
+      },
+      {
+        "id": "product-manager",
+        "workspace": "/Users/fengjiajun/.openclaw/workspace-product-manager",
+        "identity": {
+          "name": "产品经理",
+          "emoji": "📊",
+          "theme": "product",
+          "avatar": "avatars/product.png"
+        },
+        "skills": [
+          "github",
+          "gh-issues",
+          "canvas"
+        ],
+        "model": {
+          "primary": "deepseek/deepseek-chat"
+        }
+      },
+      {
+        "id": "architect",
+        "workspace": "/Users/fengjiajun/.openclaw/workspace-architect",
+        "identity": {
+          "name": "系统架构师",
+          "emoji": "🏗️",
+          "theme": "architecture",
+          "avatar": "avatars/architect.png"
+        },
+        "skills": [
+          "github",
+          "coding-agent"
+        ],
+        "model": {
+          "primary": "deepseek/deepseek-reasoner"
+        }
+      },
+      {
+        "id": "developer",
+        "workspace": "/Users/fengjiajun/.openclaw/workspace-developer",
+        "identity": {
+          "name": "开发工程师",
+          "emoji": "💻",
+          "theme": "coding",
+          "avatar": "avatars/developer.png"
+        },
+        "skills": [
+          "coding-agent",
+          "github",
+          "gh-issues",
+          "git"
+        ],
+        "model": {
+          "primary": "deepseek/deepseek-reasoner"
+        }
+      },
+      {
+        "id": "tester",
+        "workspace": "/Users/fengjiajun/.openclaw/workspace-tester",
+        "identity": {
+          "name": "测试工程师",
+          "emoji": "🧪",
+          "theme": "testing",
+          "avatar": "avatars/tester.png"
+        },
+        "skills": [
+          "github",
+          "gh-issues"
+        ],
+        "model": {
+          "primary": "deepseek/deepseek-chat"
+        }
+      },
+      {
+        "id": "reviewer",
+        "workspace": "/Users/fengjiajun/.openclaw/workspace-reviewer",
+        "identity": {
+          "name": "代码评审",
+          "emoji": "🔍",
+          "theme": "review",
+          "avatar": "avatars/reviewer.png"
+        },
+        "skills": [
+          "github",
+          "coding-agent",
+          "gh-issues"
+        ],
+        "model": {
+          "primary": "deepseek/deepseek-reasoner"
+        }
+      }
+    ]
+  }
+}
