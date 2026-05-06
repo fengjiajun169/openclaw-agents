@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "updatedAt": "2026-04-14T15:42:07.247Z",
+  "entries": {
+    "memory:memory/2026-04-13.md:32:54": {
+      "key": "memory:memory/2026-04-13.md:32:54",
+      "path": "memory/2026-04-13.md",
+      "startLine": 32,
+      "endLine": 54,
+      "source": "memory",
+      "snippet": "- **问题**: WXML 里的 `bindtap=\"chooseDraftImages\"` / `bindinput=\"onDraftInput\"` 对应 JS 里实际函数名是 `chooseDraftImages`（WXML正确）和 `onDraftInput`（WXML用了旧名？需确认）。主要问题是 `chooseDraftImages` 存在但 `onDraftInput` 在 WXML 中使用了不同名称 - **确认**: WXML 中 `onDraftInput` 和 JS 中的 `onDraftInput` 都存在，`chooseDraftImages` 在 JS/WXML 中都有。代码逻辑本身正常，未发现直接崩溃点 - **状态**: 初步确认为误报，进一步验证待后续 **4. `edit_profile.js` 潜在 bug（需验证）** - **文件**: `/Users/fengjiajun/project/ai-dating/miniprogram/pages/edit_profile/edit_profile.js` - **说明**: 本次未深入审查完整逻辑，onLoad 调用 checkLogin 后 return，但 return 后是否继续执行未知，潜在问题需后续确认 ### 技术债务 & 后续 - `my_posts.wxml` 中 `bindinput=\"onDraftInput\"` 与 JS 中 `onDraftInput` 存在命名一致性，建议统一 - 涉及 heredoc 写 JS 文件的场景，建议改用 printf 或 wr",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.5593225120157165,
+      "maxScore": 0.5593225120157165,
+      "firstRecalledAt": "2026-04-14T15:42:07.247Z",
+      "lastRecalledAt": "2026-04-14T15:42:07.247Z",
+      "queryHashes": [
+        "25638e4bfd04"
+      ],
+      "recallDays": [
+        "2026-04-14"
+      ],
+      "conceptTags": [
+        "js/wxml",
+        "edit-profile.js",
+        "my-posts.wxml",
+        "问题",
+        "wxml",
+        "bindtap",
+        "choosedraftimages",
+        "bindinput"
+      ]
+    }
+  }
+}
